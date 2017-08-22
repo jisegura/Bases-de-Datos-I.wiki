@@ -25,9 +25,9 @@ A continuación del nombre de cada atributo hay un par de datos de la forma (T, 
 ***
 
 ### Ejercicio 02
-![img-ej02](http://imagizer.imageshack.us/v2/640x480q90/923/9OUm51.png)
+![img-ej02](http://imageshack.com/a/img923/6253/RuArZh.png)
 
 ***
 
 ### Ejercicio 03
-![img-ej03](http://imagizer.imageshack.us/v2/640x480q90/924/ikZfsJ.png)
+![img-ej03](http://imageshack.com/a/img924/9324/XhFbm7.png)

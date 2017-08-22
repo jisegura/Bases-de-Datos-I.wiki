@@ -151,4 +151,4 @@ página.
 
 ### Figura 2
 
-![figura 1](http://imageshack.com/a/img922/3406/ySklMh.png)
+![figura 2](http://imageshack.com/a/img922/3406/ySklMh.png)

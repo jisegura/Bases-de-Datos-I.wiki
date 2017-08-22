@@ -20,7 +20,7 @@ A continuación del nombre de cada atributo hay un par de datos de la forma (T, 
 ***
 
 ### Ejercicio 01
-![img-ej01](http://imagizer.imageshack.us/v2/640x480q90/923/kbAwt7.png)
+![img-ej01](http://imageshack.com/a/img924/572/NOLMfN.png)
 
 ***
 

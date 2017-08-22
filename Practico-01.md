@@ -1,5 +1,3 @@
-> ## Practico 01
-
 ### Modelos de datos, creación y actualización de esquemas
 
 Para cada uno de los DERExt indicados debajo:

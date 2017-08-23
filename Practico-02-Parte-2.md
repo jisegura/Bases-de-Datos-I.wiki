@@ -83,10 +83,10 @@ tareas con sueldo mínimo menor a 6000. Mostrar el resultado ordenado por distri
 
 ```sql
 CREATE TABLE Equipo (
-	Id int NOT NULL,
-	puntos int,
-	descripcion varchar(20),
-	CONSTRAINT pk_equipo PRIMARY KEY (Id)
+  Id int NOT NULL,
+  puntos int,
+  descripcion varchar(20),
+  CONSTRAINT pk_equipo PRIMARY KEY (Id)
 );
 ```
 con los siguientes datos:

@@ -4,7 +4,7 @@
 
 ### Ejercicio 01 -​ ​Consultas​ ​(avanzadas)​ ​a​ ​la​ ​base​ ​de​ ​datos​ ​mediante​ ​SQL
 
->Considere el esquema mostrado en la Figura 1 del “Practico 2-P1”, correspondiente a una Base de
+>Considere el esquema mostrado en la Figura 1 del “Practico 02 Parte 1”, correspondiente a una Base de
 >Datos de Voluntariado y resuelva las siguientes consultas en SQL.
 
 1. Hacer un resumen de cuantas veces ha cambiado de tareas un voluntario. Indicar el número,
@@ -61,7 +61,7 @@ Unido’.
 16. Listar los datos completos de las instituciones en las que se estén ejecutando más del 20% del
 total de las tareas.
 
->Considere el esquema mostrado en la Figura 2 del “Practico 2-P1”, correspondiente a la Base de Datos
+>Considere el esquema mostrado en la Figura 2 del “Practico 02 Parte 1”, correspondiente a la Base de Datos
 >de Películas y resuelva las siguientes consultas en SQL.
 
 17. Liste el nombre de los distribuidores que hayan entregado películas en idioma Farsi durante el
@@ -89,7 +89,7 @@ CREATE TABLE Equipo (
 	CONSTRAINT pk_equipo PRIMARY KEY (Id)
 );
 ```
-con los siguientes datos:
+  con los siguientes datos:
 
 ```sql
 INSERT INTO Equipo(id, puntos) VALUES (1, null);

@@ -89,7 +89,7 @@ CREATE TABLE Equipo (
 	CONSTRAINT pk_equipo PRIMARY KEY (Id)
 );
 ```
-  con los siguientes datos:
+con los siguientes datos:
 
 ```sql
 INSERT INTO Equipo(id, puntos) VALUES (1, null);

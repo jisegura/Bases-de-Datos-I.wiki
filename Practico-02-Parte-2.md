@@ -98,32 +98,36 @@ INSERT INTO Equipo(id, puntos) VALUES (3, null);
 INSERT INTO Equipo(id, puntos) VALUES (4, null);
 ```
 
-  1. Que retornan las siguientes consultas?
+  * Que retornan las siguientes consultas?
 
-    1. ```sql
-       SELECT avg(puntos), count(puntos), count(*)
-       FROM Equipo;
-       ```
+    1. 
+    ```sql
+    SELECT avg(puntos), count(puntos), count(*)
+    FROM Equipo;
+    ```
 
-    2. ```sql
-       SELECT id, ‘Su descripción es ’|| descripcion
-       FROM equipo
-       WHERE puntos NOT IN (select distinct puntos from equipo);
-       ```
+    2. 
+    ```sql
+    SELECT id, ‘Su descripción es ’|| descripcion
+    FROM equipo
+    WHERE puntos NOT IN (select distinct puntos from equipo);
+    ```
 
-    3. ```sql
-       SELECT *
-       FROM equipo
-       WHERE puntos NOT IN (select distinct puntos from equipo);
-       ```
+    3. 
+    ```sql
+    SELECT *
+    FROM equipo
+    WHERE puntos NOT IN (select distinct puntos from equipo);
+    ```
 
-    4. ```sql
-       SELECT *
-       FROM equipo e1 JOIN equipo e2
-       ON (e1.puntos = e2.puntos);
-       ```
+    4. 
+    ```sql
+    SELECT *
+    FROM equipo e1 JOIN equipo e2
+    ON (e1.puntos = e2.puntos);
+    ```
 
-  2. Modifique las consultas 1 y 2 para que devuelva los valores nulos como ceros o blancos.
+  * Modifique las consultas 1 y 2 para que devuelva los valores nulos como ceros o blancos.
 
 2. Cuales son los voluntarios que no selecciona la siguiente consulta?
 

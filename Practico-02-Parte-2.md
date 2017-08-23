@@ -98,7 +98,7 @@ INSERT INTO Equipo(id, puntos) VALUES (3, null);
 INSERT INTO Equipo(id, puntos) VALUES (4, null);
 ```
 
-  * Que retornan las siguientes consultas?
+  1. Que retornan las siguientes consultas?
 
     1. ```sql
        SELECT avg(puntos), count(puntos), count(*)
@@ -123,7 +123,7 @@ INSERT INTO Equipo(id, puntos) VALUES (4, null);
        ON (e1.puntos = e2.puntos);
        ```
 
-  * Modifique las consultas 1 y 2 para que devuelva los valores nulos como ceros o blancos.
+  2. Modifique las consultas 1 y 2 para que devuelva los valores nulos como ceros o blancos.
 
 2. Cuales son los voluntarios que no selecciona la siguiente consulta?
 
